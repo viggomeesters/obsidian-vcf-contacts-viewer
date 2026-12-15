@@ -4,7 +4,7 @@
 
 - ID: `vcf-contacts-viewer`
 - Name: `VCF Contacts Viewer`
-- Version: `0.1.0`
+- Version at submission: `0.1.0`
 - Minimum app version: `1.5.0`
 - Repository: `https://github.com/viggomeesters/obsidian-vcf-contacts-viewer`
 
