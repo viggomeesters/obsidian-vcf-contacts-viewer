@@ -1,5 +1,9 @@
 # Changelog
 
+## [Unreleased]
+
+- The active view button, the selected contact and the warnings use the theme's accent and warning colours instead of fixed colours, so the viewer follows the theme and light or dark mode.
+
 ## 0.1.2 - 2026-11-16
 
 - Adapt compact layouts to viewer pane width while retaining the existing viewport fallback.

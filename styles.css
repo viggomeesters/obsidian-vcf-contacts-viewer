@@ -4,9 +4,10 @@
   --vcf-border: color-mix(in srgb, var(--text-muted) 22%, transparent);
   --vcf-panel: color-mix(in srgb, var(--background-primary) 86%, var(--background-secondary));
   --vcf-soft: color-mix(in srgb, var(--background-secondary) 82%, var(--background-primary));
-  --vcf-accent: #0f766e;
-  --vcf-accent-strong: #0d9488;
-  --vcf-warning: #a16207;
+  /* Accent and warning colours come from the theme. */
+  --vcf-accent: var(--interactive-accent);
+  --vcf-accent-strong: var(--interactive-accent);
+  --vcf-warning: var(--text-warning);
   color: var(--text-normal);
   display: flex;
   flex-direction: column;
@@ -102,7 +103,7 @@
 
 .vcf-contacts-viewer__segmented button.is-active {
   background: var(--vcf-accent);
-  color: white;
+  color: var(--text-on-accent);
 }
 
 .vcf-contacts-viewer__icon-button {
@@ -137,7 +138,7 @@
 }
 
 .vcf-contacts-viewer__warnings-title {
-  color: var(--vcf-warning);
+  color: color-mix(in srgb, var(--vcf-warning) 65%, var(--text-normal));
   font-size: 12px;
   font-weight: 800;
   text-transform: uppercase;
