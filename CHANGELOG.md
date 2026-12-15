@@ -1,6 +1,6 @@
 # Changelog
 
-## [Unreleased]
+## [0.1.3] - 2026-12-15
 
 - The active view button, the selected contact and the warnings use the theme's accent and warning colours instead of fixed colours, so the viewer follows the theme and light or dark mode.
 
